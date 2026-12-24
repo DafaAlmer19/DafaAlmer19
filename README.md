@@ -13,4 +13,4 @@ Software & Game Development student based in Bandar Lampung, Indonesia. I spend 
 
 **Links**
 - [Portfolio](https://dafaalmer19.github.io/portofolio/)
-- [LinkedIn](www.linkedin.com/in/dafa-almer-dzaky-23532b458)
+- [LinkedIn](https://www.linkedin.com/in/dafa-almer-dzaky-23532b458)
