@@ -8,9 +8,9 @@ Software & Game Development student based in Bandar Lampung, Indonesia. I build 
 
 **Selected Projects**
 - **[prompt-bench](https://github.com/DafaAlmer19/prompt-bench)** — Python CLI for batch-evaluating LLM prompts with latency, token, and keyword metrics.
-- **[file-tidy](https://github.com/DafaAlmer19/file-tidy)** — Python CLI folder organizer with `--dry-run` preview, collision protection, and `--undo` logs.
-- **[DailyNest](https://dafaalmer19.github.io/dailynest/)** — Local-first 5-in-1 personal workspace (Tasks, Notes, Wishlist, Bookmarks, Habit Tracker).
-- **Browser Utilities** — [DiffCheck](https://dafaalmer19.github.io/diff-checker/) · [MD-Tidy](https://dafaalmer19.github.io/md-tidy/) · [ImgSlim](https://dafaalmer19.github.io/imgslim/) · [CSVTidy](https://dafaalmer19.github.io/csvtidy/)
+- **[folder-organizer](https://github.com/DafaAlmer19/folder-organizer)** — Python CLI folder organizer (`file-tidy`) with `--dry-run` preview, collision protection, and `--undo` logs.
+- **[DailyNest](https://dafaalmer19.github.io/DailyNest/)** — Local-first 5-in-1 personal workspace (Tasks, Notes, Wishlist, Bookmarks, Habit Tracker).
+- **Browser Utilities** — [DiffCheck](https://dafaalmer19.github.io/diff-checker/) · [MD-Tidy](https://dafaalmer19.github.io/markdown-preview/) · [ImgSlim](https://dafaalmer19.github.io/image-compressor/) · [CSVTidy](https://dafaalmer19.github.io/csv-cleaner/)
 - **Zombie Survival Game** — Level-based 2D top-down shooter built with Unity and C#.
 
 **Links**
