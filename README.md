@@ -1,17 +1,18 @@
-**### Hi, I'm Dafa
+### Hi, I'm Dafa
 
-Software & Game Development student based in Bandar Lampung, Indonesia. I spend most of my time building web apps, experimenting with small games, and setting up AI-assisted workflows.
+Software & Game Development student based in Bandar Lampung, Indonesia. I build zero-dependency browser tools, Python CLI utilities, 2D games, and AI-assisted workflows.
 
 **Tech & Tools**
-- **Code:** Python, C#, HTML, CSS
-- **Workflow & Apps:** Git, Google Colab, LLM APIs, Google Sheets, Obsidian, Canva, CapCut
+- **Languages:** Python, JavaScript, C#, HTML5, CSS3
+- **Workflow & APIs:** Git, GitHub, Groq / OpenAI-Compatible LLM APIs, Canvas API, Google Colab, Google Sheets, Obsidian
 
 **Selected Projects**
-- **Zombie Shooter Game** — Level-based shooter project built for school coursework.
-- **Web & Management Apps** — Hotel website, library record tracker, and laundry management app.
-- **AI Workflow Automation** — Internal spreadsheet + LLM API pipeline built during my internship at Universitas Teknokrat Indonesia to streamline content processing.
+- **[prompt-bench](https://github.com/DafaAlmer19/prompt-bench)** — Python CLI for batch-evaluating LLM prompts with latency, token, and keyword metrics.
+- **[file-tidy](https://github.com/DafaAlmer19/file-tidy)** — Python CLI folder organizer with `--dry-run` preview, collision protection, and `--undo` logs.
+- **[DailyNest](https://dafaalmer19.github.io/dailynest/)** — Local-first 5-in-1 personal workspace (Tasks, Notes, Wishlist, Bookmarks, Habit Tracker).
+- **Browser Utilities** — [DiffCheck](https://dafaalmer19.github.io/diff-checker/) · [MD-Tidy](https://dafaalmer19.github.io/md-tidy/) · [ImgSlim](https://dafaalmer19.github.io/imgslim/) · [CSVTidy](https://dafaalmer19.github.io/csvtidy/)
+- **Zombie Survival Game** — Level-based 2D top-down shooter built with Unity and C#.
 
 **Links**
 - [Portfolio](https://dafaalmer19.github.io/portofolio/)
 - [LinkedIn](https://www.linkedin.com/in/dafa-almer-dzaky109/)
-**
