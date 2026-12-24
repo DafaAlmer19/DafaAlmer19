@@ -1,4 +1,4 @@
-### Hi, I'm Dafa
+**### Hi, I'm Dafa
 
 Software & Game Development student based in Bandar Lampung, Indonesia. I spend most of my time building web apps, experimenting with small games, and setting up AI-assisted workflows.
 
@@ -14,3 +14,4 @@ Software & Game Development student based in Bandar Lampung, Indonesia. I spend 
 **Links**
 - [Portfolio](https://dafaalmer19.github.io/portofolio/)
 - [LinkedIn](https://www.linkedin.com/in/dafa-almer-dzaky109/)
+**
