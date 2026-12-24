@@ -1,33 +1,16 @@
-## HelloWorld, I'm Dafa😁
-![DafaAlmer19](Banner1.png)
+### Hi, I'm Dafa
 
-🎓 I'm a vocational high school student majoring in Software Development  
-💻 Aspiring Programmer  
-🚀 Currently learning: C++, C#, Web Development, Game Development
+Software & Game Development student based in Bandar Lampung, Indonesia. I spend most of my time building web apps, experimenting with small games, and setting up AI-assisted workflows.
 
----
+**Tech & Tools**
+- **Code:** Python, C#, HTML, CSS
+- **Workflow & Apps:** Git, Google Colab, LLM APIs, Google Sheets, Obsidian, Canva, CapCut
 
-#### 🔥 About Me
+**Selected Projects**
+- **Zombie Shooter Game** — Level-based shooter project built for school coursework.
+- **Web & Management Apps** — Hotel website, library record tracker, and laundry management app.
+- **AI Workflow Automation** — Internal spreadsheet + LLM API pipeline built during my internship at Universitas Teknokrat Indonesia to streamline content processing.
 
-- 🌱 I love learning new programming languages
-- 🧠 Currently improving my algorithm & data structure skills
-- 🎮 Interested in game development
-- 💡 Building small projects to improve every day
-
----
-
-#### 🛠 Skills
-
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> \
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" /> \
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> \
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-
----
-
-#### 📫 Let's Connect
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dafa_nihhhh)![](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white) ![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-
-#
-![Quote](MyQuote.png)
+**Links**
+- [Portfolio](https://dafaalmer19.github.io/portofolio/)
+- [LinkedIn](https://www.linkedin.com/in/dafa-almer-dzaky-23532b458 )
